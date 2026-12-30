@@ -1,0 +1,10 @@
+[ 11000 ]    Everyone Else is a Returnee - Toika - Php 550
+[ 10010 ]    Overgeared - Park Saenal - Php 600
+[ 11001 ]    Seoul Station's Necromancer - Woo Jinseol - Php 600
+[ 10100 ]    Tales of Demons and Gods - Mad Snail - Php 500
+[ 10101 ]    The Book Eating Magician - McEnroe - Php 550
+[ 10011 ]    The Novel's Extra - Jee Gab Song - Php 600
+[ 11100 ]    Tokyo Revengers - Ken Wakui - Php 3200
+[ 11101 ]    Chainsaw Man - Tatsuki Fujimoto - Php 2150
+[ 11110 ]    Jujutsu Kaisen - Gege Akutami - Php 2490
+[ 00000 ]  labyu - meee - Php 69
